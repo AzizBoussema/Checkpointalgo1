@@ -1,0 +1,29 @@
+ALGORITHM AnalysePhrase
+VAR
+    str="un jour je devienderai developpeur web.";
+    calcCar=0;
+    calcWord=1;
+    CalcVoy=0;
+    i=0;
+
+BEGIN
+// condition d'arret du calcul
+WHILE (str[i] !== '.') DO
+
+// calcul du nombre de caractere
+        calcCar++;
+
+    IF (str[i]===' ') THEN
+
+// calcul du nombre de mots
+        calcWord++;
+
+    END_IF
+// calcul du nombre de voyelles
+    IF (str[i] .includes {'A','a','I','i','O','o','E','e','U','u'} THEN
+        CalcVoy++;
+    END_IF
+// le passage au caracter suivant
+    i++
+END_WHILE
+END
